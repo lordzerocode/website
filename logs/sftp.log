@@ -1,0 +1,365 @@
+Jul  2 11:35:24 10.71.56.0 a1630912 Connection from 10.71.56.0 port 10732 on 82.165.90.146 port 22 rdomain ""
+Jul  2 11:35:25 10.71.56.0 a1630912 Accepted password for a1630912 from 10.71.56.0 port 10732 ssh2
+Jul  2 11:35:25 10.71.56.0 a1630912 Starting session: subsystem 'sftp' for a1630912 from 10.71.56.0 port 10732 id 0
+Jul  2 11:35:25 10.71.56.0 a1630912 session opened for local user a1630912 from [10.71.56.0]
+Jul  2 11:36:59 10.71.56.0 a1630912 Connection from 10.71.56.0 port 14780 on 82.165.90.146 port 22 rdomain ""
+Jul  2 11:37:00 10.71.56.0 a1630912 Accepted password for a1630912 from 10.71.56.0 port 14780 ssh2
+Jul  2 11:36:59 10.71.56.0 a1630912 Connection from 10.71.56.0 port 14774 on 82.165.90.146 port 22 rdomain ""
+Jul  2 11:37:00 10.71.56.0 a1630912 Accepted password for a1630912 from 10.71.56.0 port 14774 ssh2
+Jul  2 11:37:00 10.71.56.0 a1630912 Starting session: subsystem 'sftp' for a1630912 from 10.71.56.0 port 14780 id 0
+Jul  2 11:37:00 10.71.56.0 a1630912 Starting session: subsystem 'sftp' for a1630912 from 10.71.56.0 port 14774 id 0
+Jul  2 11:37:00 10.71.56.0 a1630912 session opened for local user a1630912 from [10.71.56.0]
+Jul  2 11:37:00 10.71.56.0 a1630912 session opened for local user a1630912 from [10.71.56.0]
+Jul  2 11:37:00 10.71.56.0 a1630912 open "/games/games.html" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:00 10.71.56.0 a1630912 open "/games/history.html" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:01 10.71.56.0 a1630912 close "/games/games.html" bytes read 0 written 618
+Jul  2 11:37:01 10.71.56.0 a1630912 [10.71.56.0|put|1|618|0|0|0|2f67616d65732f67616d65732e68746d6c|]
+Jul  2 11:37:01 10.71.56.0 a1630912 close "/games/history.html" bytes read 0 written 1133
+Jul  2 11:37:01 10.71.56.0 a1630912 [10.71.56.0|put|1|1133|0|0|0|2f67616d65732f686973746f72792e68746d6c|]
+Jul  2 11:37:01 10.71.56.0 a1630912 open "/games/index.html" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:01 10.71.56.0 a1630912 open "/games/music.html" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:01 10.71.56.0 a1630912 close "/games/index.html" bytes read 0 written 1694
+Jul  2 11:37:01 10.71.56.0 a1630912 [10.71.56.0|put|0|1694|0|0|0|2f67616d65732f696e6465782e68746d6c|]
+Jul  2 11:37:01 10.71.56.0 a1630912 close "/games/music.html" bytes read 0 written 946
+Jul  2 11:37:01 10.71.56.0 a1630912 [10.71.56.0|put|0|946|0|0|0|2f67616d65732f6d757369632e68746d6c|]
+Jul  2 11:37:01 10.71.56.0 a1630912 open "/games/news.html" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:01 10.71.56.0 a1630912 open "/games/style.css" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:01 10.71.56.0 a1630912 close "/games/news.html" bytes read 0 written 1558
+Jul  2 11:37:01 10.71.56.0 a1630912 [10.71.56.0|put|0|1558|0|0|0|2f67616d65732f6e6577732e68746d6c|]
+Jul  2 11:37:01 10.71.56.0 a1630912 close "/games/style.css" bytes read 0 written 1810
+Jul  2 11:37:01 10.71.56.0 a1630912 [10.71.56.0|put|0|1810|0|0|0|2f67616d65732f7374796c652e637373|]
+Jul  2 11:37:01 10.71.56.0 a1630912 sent status No such file
+Jul  2 11:37:01 10.71.56.0 a1630912 mkdir name "/games/audio" mode 0777
+Jul  2 11:37:01 10.71.56.0 a1630912 [10.71.56.0|mkdir|0|0|511|0|0|2f67616d65732f617564696f|]
+Jul  2 11:37:01 10.71.56.0 a1630912 open "/games/audio/destination - Lish Grooves.mp3" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:01 10.71.56.0 a1630912 open "/games/audio/blueprint for the future - Lish Grooves.mp3" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:16 10.71.56.0 a1630912 close "/games/audio/destination - Lish Grooves.mp3" bytes read 0 written 8389522
+Jul  2 11:37:16 10.71.56.0 a1630912 [10.71.56.0|put|15|8389522|0|0|0|2f67616d65732f617564696f2f64657374696e6174696f6e202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:37:16 10.71.56.0 a1630912 open "/games/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:19 10.71.56.0 a1630912 close "/games/audio/blueprint for the future - Lish Grooves.mp3" bytes read 0 written 9926567
+Jul  2 11:37:19 10.71.56.0 a1630912 [10.71.56.0|put|18|9926567|0|0|0|2f67616d65732f617564696f2f626c75657072696e7420666f722074686520667574757265202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:37:19 10.71.56.0 a1630912 sent status No such file
+Jul  2 11:37:19 10.71.56.0 a1630912 sent status No such file
+Jul  2 11:37:19 10.71.56.0 a1630912 sent status No such file
+Jul  2 11:37:19 10.71.56.0 a1630912 mkdir name "/games/games" mode 0777
+Jul  2 11:37:19 10.71.56.0 a1630912 [10.71.56.0|mkdir|0|0|511|0|0|2f67616d65732f67616d6573|]
+Jul  2 11:37:19 10.71.56.0 a1630912 mkdir name "/games/games/snake-game" mode 0777
+Jul  2 11:37:19 10.71.56.0 a1630912 [10.71.56.0|mkdir|0|0|511|0|0|2f67616d65732f67616d65732f736e616b652d67616d65|]
+Jul  2 11:37:20 10.71.56.0 a1630912 open "/games/games/snake-game/SnakeGame-1.0.exe" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:24 10.71.56.0 a1630912 close "/games/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" bytes read 0 written 6112690
+Jul  2 11:37:24 10.71.56.0 a1630912 [10.71.56.0|put|8|6112690|0|0|0|2f67616d65732f617564696f2f506f6e67207468652041746d6f737068657265202d2044616e205f4c65626f5f204c65626f7769747a2c20546f6e65205365656b65722e6d7033|]
+Jul  2 11:37:24 10.71.56.0 a1630912 sent status No such file
+Jul  2 11:37:24 10.71.56.0 a1630912 mkdir name "/games/images" mode 0777
+Jul  2 11:37:24 10.71.56.0 a1630912 [10.71.56.0|mkdir|0|0|511|0|0|2f67616d65732f696d61676573|]
+Jul  2 11:37:26 10.71.56.0 a1630912 open "/games/images/background.jpg" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:26 10.71.56.0 a1630912 close "/games/images/background.jpg" bytes read 0 written 67682
+Jul  2 11:37:26 10.71.56.0 a1630912 [10.71.56.0|put|0|67682|0|0|0|2f67616d65732f696d616765732f6261636b67726f756e642e6a7067|]
+Jul  2 11:37:26 10.71.56.0 a1630912 open "/games/images/dog.jpg" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:27 10.71.56.0 a1630912 close "/games/images/dog.jpg" bytes read 0 written 22121
+Jul  2 11:37:27 10.71.56.0 a1630912 [10.71.56.0|put|1|22121|0|0|0|2f67616d65732f696d616765732f646f672e6a7067|]
+Jul  2 11:37:27 10.71.56.0 a1630912 open "/games/images/dogy.gif" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:27 10.71.56.0 a1630912 close "/games/images/dogy.gif" bytes read 0 written 317605
+Jul  2 11:37:27 10.71.56.0 a1630912 [10.71.56.0|put|0|317605|0|0|0|2f67616d65732f696d616765732f646f67792e676966|]
+Jul  2 11:37:28 10.71.56.0 a1630912 open "/games/images/Z.jpg" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:37:28 10.71.56.0 a1630912 close "/games/images/Z.jpg" bytes read 0 written 14227
+Jul  2 11:37:28 10.71.56.0 a1630912 [10.71.56.0|put|0|14227|0|0|0|2f67616d65732f696d616765732f5a2e6a7067|]
+Jul  2 11:38:06 10.71.56.0 a1630912 close "/games/games/snake-game/SnakeGame-1.0.exe" bytes read 0 written 52014592
+Jul  2 11:38:06 10.71.56.0 a1630912 [10.71.56.0|put|46|52014592|0|0|0|2f67616d65732f67616d65732f736e616b652d67616d652f536e616b6547616d652d312e302e657865|]
+Jul  2 11:38:28 10.71.56.0 a1630912 session closed for local user a1630912 from [10.71.56.0]
+Jul  2 11:39:06 10.71.56.0 a1630912 Connection closed by 10.71.56.0 port 14780
+Jul  2 11:39:06 10.71.56.0 a1630912 session closed for local user a1630912 from [10.71.56.0]
+Jul  2 11:44:43 10.71.56.0 a1630912 Connection from 10.71.56.0 port 51220 on 82.165.90.146 port 22 rdomain ""
+Jul  2 11:44:43 10.71.56.0 a1630912 Accepted password for a1630912 from 10.71.56.0 port 51220 ssh2
+Jul  2 11:44:43 10.71.56.0 a1630912 Connection from 10.71.56.0 port 52380 on 82.165.90.146 port 22 rdomain ""
+Jul  2 11:44:43 10.71.56.0 a1630912 Accepted password for a1630912 from 10.71.56.0 port 52380 ssh2
+Jul  2 11:44:44 10.71.56.0 a1630912 Starting session: subsystem 'sftp' for a1630912 from 10.71.56.0 port 51220 id 0
+Jul  2 11:44:44 10.71.56.0 a1630912 session opened for local user a1630912 from [10.71.56.0]
+Jul  2 11:44:44 10.71.56.0 a1630912 Starting session: subsystem 'sftp' for a1630912 from 10.71.56.0 port 52380 id 0
+Jul  2 11:44:44 10.71.56.0 a1630912 session opened for local user a1630912 from [10.71.56.0]
+Jul  2 11:44:44 10.71.56.0 a1630912 open "/website/images/history.html" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:44:44 10.71.56.0 a1630912 open "/website/images/games.html" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:44:44 10.71.56.0 a1630912 close "/website/images/history.html" bytes read 0 written 1133
+Jul  2 11:44:44 10.71.56.0 a1630912 [10.71.56.0|put|0|1133|0|0|0|2f776562736974652f696d616765732f686973746f72792e68746d6c|]
+Jul  2 11:44:44 10.71.56.0 a1630912 close "/website/images/games.html" bytes read 0 written 618
+Jul  2 11:44:44 10.71.56.0 a1630912 [10.71.56.0|put|0|618|0|0|0|2f776562736974652f696d616765732f67616d65732e68746d6c|]
+Jul  2 11:44:44 10.71.56.0 a1630912 open "/website/images/index.html" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:44:44 10.71.56.0 a1630912 open "/website/images/music.html" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:44:45 10.71.56.0 a1630912 close "/website/images/index.html" bytes read 0 written 1694
+Jul  2 11:44:45 10.71.56.0 a1630912 [10.71.56.0|put|0|1694|0|0|0|2f776562736974652f696d616765732f696e6465782e68746d6c|]
+Jul  2 11:44:45 10.71.56.0 a1630912 close "/website/images/music.html" bytes read 0 written 946
+Jul  2 11:44:45 10.71.56.0 a1630912 [10.71.56.0|put|1|946|0|0|0|2f776562736974652f696d616765732f6d757369632e68746d6c|]
+Jul  2 11:44:45 10.71.56.0 a1630912 open "/website/images/news.html" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:44:45 10.71.56.0 a1630912 open "/website/images/style.css" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:44:45 10.71.56.0 a1630912 close "/website/images/news.html" bytes read 0 written 1558
+Jul  2 11:44:45 10.71.56.0 a1630912 [10.71.56.0|put|0|1558|0|0|0|2f776562736974652f696d616765732f6e6577732e68746d6c|]
+Jul  2 11:44:45 10.71.56.0 a1630912 close "/website/images/style.css" bytes read 0 written 1810
+Jul  2 11:44:45 10.71.56.0 a1630912 [10.71.56.0|put|0|1810|0|0|0|2f776562736974652f696d616765732f7374796c652e637373|]
+Jul  2 11:44:45 10.71.56.0 a1630912 sent status No such file
+Jul  2 11:44:45 10.71.56.0 a1630912 mkdir name "/website/images/audio" mode 0777
+Jul  2 11:44:45 10.71.56.0 a1630912 [10.71.56.0|mkdir|0|0|511|0|0|2f776562736974652f696d616765732f617564696f|]
+Jul  2 11:44:45 10.71.56.0 a1630912 open "/website/images/audio/blueprint for the future - Lish Grooves.mp3" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:44:45 10.71.56.0 a1630912 open "/website/images/audio/destination - Lish Grooves.mp3" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:44:59 10.71.56.0 a1630912 close "/website/images/audio/destination - Lish Grooves.mp3" bytes read 0 written 8389522
+Jul  2 11:44:59 10.71.56.0 a1630912 [10.71.56.0|put|14|8389522|0|0|0|2f776562736974652f696d616765732f617564696f2f64657374696e6174696f6e202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:44:59 10.71.56.0 a1630912 open "/website/images/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:45:01 10.71.56.0 a1630912 close "/website/images/audio/blueprint for the future - Lish Grooves.mp3" bytes read 0 written 9926567
+Jul  2 11:45:01 10.71.56.0 a1630912 [10.71.56.0|put|16|9926567|0|0|0|2f776562736974652f696d616765732f617564696f2f626c75657072696e7420666f722074686520667574757265202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:45:01 10.71.56.0 a1630912 sent status No such file
+Jul  2 11:45:02 10.71.56.0 a1630912 sent status No such file
+Jul  2 11:45:02 10.71.56.0 a1630912 sent status No such file
+Jul  2 11:45:02 10.71.56.0 a1630912 mkdir name "/website/images/games" mode 0777
+Jul  2 11:45:02 10.71.56.0 a1630912 [10.71.56.0|mkdir|0|0|511|0|0|2f776562736974652f696d616765732f67616d6573|]
+Jul  2 11:45:03 10.71.56.0 a1630912 mkdir name "/website/images/games/snake-game" mode 0777
+Jul  2 11:45:03 10.71.56.0 a1630912 [10.71.56.0|mkdir|0|0|511|0|0|2f776562736974652f696d616765732f67616d65732f736e616b652d67616d65|]
+Jul  2 11:45:04 10.71.56.0 a1630912 open "/website/images/games/snake-game/SnakeGame-1.0.exe" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:45:08 10.71.56.0 a1630912 close "/website/images/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" bytes read 0 written 6112690
+Jul  2 11:45:08 10.71.56.0 a1630912 [10.71.56.0|put|9|6112690|0|0|0|2f776562736974652f696d616765732f617564696f2f506f6e67207468652041746d6f737068657265202d2044616e205f4c65626f5f204c65626f7769747a2c20546f6e65205365656b65722e6d7033|]
+Jul  2 11:45:08 10.71.56.0 a1630912 sent status No such file
+Jul  2 11:45:08 10.71.56.0 a1630912 mkdir name "/website/images/images" mode 0777
+Jul  2 11:45:08 10.71.56.0 a1630912 [10.71.56.0|mkdir|0|0|511|0|0|2f776562736974652f696d616765732f696d61676573|]
+Jul  2 11:45:09 10.71.56.0 a1630912 open "/website/images/images/background.jpg" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:45:09 10.71.56.0 a1630912 close "/website/images/images/background.jpg" bytes read 0 written 67682
+Jul  2 11:45:09 10.71.56.0 a1630912 [10.71.56.0|put|0|67682|0|0|0|2f776562736974652f696d616765732f696d616765732f6261636b67726f756e642e6a7067|]
+Jul  2 11:45:09 10.71.56.0 a1630912 open "/website/images/images/dog.jpg" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:45:09 10.71.56.0 a1630912 close "/website/images/images/dog.jpg" bytes read 0 written 22121
+Jul  2 11:45:09 10.71.56.0 a1630912 [10.71.56.0|put|0|22121|0|0|0|2f776562736974652f696d616765732f696d616765732f646f672e6a7067|]
+Jul  2 11:45:09 10.71.56.0 a1630912 open "/website/images/images/dogy.gif" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:45:10 10.71.56.0 a1630912 close "/website/images/images/dogy.gif" bytes read 0 written 317605
+Jul  2 11:45:10 10.71.56.0 a1630912 [10.71.56.0|put|1|317605|0|0|0|2f776562736974652f696d616765732f696d616765732f646f67792e676966|]
+Jul  2 11:45:10 10.71.56.0 a1630912 open "/website/images/images/Z.jpg" flags WRITE,CREATE,TRUNCATE mode 0666
+Jul  2 11:45:10 10.71.56.0 a1630912 close "/website/images/images/Z.jpg" bytes read 0 written 14227
+Jul  2 11:45:10 10.71.56.0 a1630912 [10.71.56.0|put|0|14227|0|0|0|2f776562736974652f696d616765732f696d616765732f5a2e6a7067|]
+Jul  2 11:45:45 10.71.56.0 a1630912 close "/website/images/games/snake-game/SnakeGame-1.0.exe" bytes read 0 written 52014592
+Jul  2 11:45:45 10.71.56.0 a1630912 [10.71.56.0|put|41|52014592|0|0|0|2f776562736974652f696d616765732f67616d65732f736e616b652d67616d652f536e616b6547616d652d312e302e657865|]
+Jul  2 11:46:10 10.71.56.0 a1630912 Connection closed by 10.71.56.0 port 51220
+Jul  2 11:46:10 10.71.56.0 a1630912 session closed for local user a1630912 from [10.71.56.0]
+Jul  2 11:46:45 10.71.56.0 a1630912 session closed for local user a1630912 from [10.71.56.0]
+Jul  2 11:50:11 10.71.56.0 a1630912 Connection from 10.71.56.0 port 21972 on 82.165.90.146 port 22 rdomain ""
+Jul  2 11:50:12 10.71.56.0 a1630912 Accepted password for a1630912 from 10.71.56.0 port 21972 ssh2
+Jul  2 11:50:11 10.71.56.0 a1630912 Connection from 10.71.56.0 port 21968 on 82.165.90.146 port 22 rdomain ""
+Jul  2 11:50:12 10.71.56.0 a1630912 Accepted password for a1630912 from 10.71.56.0 port 21968 ssh2
+Jul  2 11:50:12 10.71.56.0 a1630912 Starting session: subsystem 'sftp' for a1630912 from 10.71.56.0 port 21968 id 0
+Jul  2 11:50:12 10.71.56.0 a1630912 session opened for local user a1630912 from [10.71.56.0]
+Jul  2 11:50:12 10.71.56.0 a1630912 Starting session: subsystem 'sftp' for a1630912 from 10.71.56.0 port 21972 id 0
+Jul  2 11:50:12 10.71.56.0 a1630912 session opened for local user a1630912 from [10.71.56.0]
+Jul  2 11:50:17 10.71.56.0 a1630912 open "/website/history.html" flags READ mode 0666
+Jul  2 11:50:17 10.71.56.0 a1630912 open "/website/games.html" flags READ mode 0666
+Jul  2 11:50:18 10.71.56.0 a1630912 close "/website/games.html" bytes read 196 written 0
+Jul  2 11:50:18 10.71.56.0 a1630912 [10.71.56.0|get|1|196|0|0|0|2f776562736974652f67616d65732e68746d6c|]
+Jul  2 11:50:18 10.71.56.0 a1630912 close "/website/history.html" bytes read 654 written 0
+Jul  2 11:50:18 10.71.56.0 a1630912 [10.71.56.0|get|1|654|0|0|0|2f776562736974652f686973746f72792e68746d6c|]
+Jul  2 11:50:18 10.71.56.0 a1630912 open "/website/index.html" flags READ mode 0666
+Jul  2 11:50:18 10.71.56.0 a1630912 open "/website/music.html" flags READ mode 0666
+Jul  2 11:50:18 10.71.56.0 a1630912 close "/website/index.html" bytes read 789 written 0
+Jul  2 11:50:18 10.71.56.0 a1630912 [10.71.56.0|get|0|789|0|0|0|2f776562736974652f696e6465782e68746d6c|]
+Jul  2 11:50:18 10.71.56.0 a1630912 close "/website/music.html" bytes read 549 written 0
+Jul  2 11:50:18 10.71.56.0 a1630912 [10.71.56.0|get|0|549|0|0|0|2f776562736974652f6d757369632e68746d6c|]
+Jul  2 11:50:18 10.71.56.0 a1630912 open "/website/news.html" flags READ mode 0666
+Jul  2 11:50:18 10.71.56.0 a1630912 open "/website/style.css" flags READ mode 0666
+Jul  2 11:50:18 10.71.56.0 a1630912 close "/website/news.html" bytes read 970 written 0
+Jul  2 11:50:18 10.71.56.0 a1630912 [10.71.56.0|get|0|970|0|0|0|2f776562736974652f6e6577732e68746d6c|]
+Jul  2 11:50:18 10.71.56.0 a1630912 close "/website/style.css" bytes read 374 written 0
+Jul  2 11:50:18 10.71.56.0 a1630912 [10.71.56.0|get|0|374|0|0|0|2f776562736974652f7374796c652e637373|]
+Jul  2 11:50:18 10.71.56.0 a1630912 open "/website/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" flags READ mode 0666
+Jul  2 11:50:18 10.71.56.0 a1630912 open "/website/audio/blueprint for the future - Lish Grooves.mp3" flags READ mode 0666
+Jul  2 11:50:22 10.71.56.0 a1630912 close "/website/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" bytes read 6112690 written 0
+Jul  2 11:50:22 10.71.56.0 a1630912 [10.71.56.0|get|4|6112690|0|0|0|2f776562736974652f617564696f2f506f6e67207468652041746d6f737068657265202d2044616e205f4c65626f5f204c65626f7769747a2c20546f6e65205365656b65722e6d7033|]
+Jul  2 11:50:23 10.71.56.0 a1630912 open "/website/audio/destination - Lish Grooves.mp3" flags READ mode 0666
+Jul  2 11:50:28 10.71.56.0 a1630912 close "/website/audio/blueprint for the future - Lish Grooves.mp3" bytes read 9926567 written 0
+Jul  2 11:50:28 10.71.56.0 a1630912 [10.71.56.0|get|10|9926567|0|0|0|2f776562736974652f617564696f2f626c75657072696e7420666f722074686520667574757265202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:50:28 10.71.56.0 a1630912 open "/website/games/snake-game/SnakeGame-1.0.exe" flags READ mode 0666
+Jul  2 11:50:31 10.71.56.0 a1630912 close "/website/audio/destination - Lish Grooves.mp3" bytes read 8389522 written 0
+Jul  2 11:50:31 10.71.56.0 a1630912 [10.71.56.0|get|8|8389522|0|0|0|2f776562736974652f617564696f2f64657374696e6174696f6e202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:50:31 10.71.56.0 a1630912 open "/website/images/style.css" flags READ mode 0666
+Jul  2 11:50:31 10.71.56.0 a1630912 close "/website/images/style.css" bytes read 1810 written 0
+Jul  2 11:50:31 10.71.56.0 a1630912 [10.71.56.0|get|0|1810|0|0|0|2f776562736974652f696d616765732f7374796c652e637373|]
+Jul  2 11:50:31 10.71.56.0 a1630912 open "/website/images/news.html" flags READ mode 0666
+Jul  2 11:50:32 10.71.56.0 a1630912 close "/website/images/news.html" bytes read 1558 written 0
+Jul  2 11:50:32 10.71.56.0 a1630912 [10.71.56.0|get|1|1558|0|0|0|2f776562736974652f696d616765732f6e6577732e68746d6c|]
+Jul  2 11:50:32 10.71.56.0 a1630912 open "/website/images/music.html" flags READ mode 0666
+Jul  2 11:50:32 10.71.56.0 a1630912 close "/website/images/music.html" bytes read 946 written 0
+Jul  2 11:50:32 10.71.56.0 a1630912 [10.71.56.0|get|0|946|0|0|0|2f776562736974652f696d616765732f6d757369632e68746d6c|]
+Jul  2 11:50:32 10.71.56.0 a1630912 open "/website/images/index.html" flags READ mode 0666
+Jul  2 11:50:32 10.71.56.0 a1630912 close "/website/images/index.html" bytes read 1694 written 0
+Jul  2 11:50:32 10.71.56.0 a1630912 [10.71.56.0|get|0|1694|0|0|0|2f776562736974652f696d616765732f696e6465782e68746d6c|]
+Jul  2 11:50:32 10.71.56.0 a1630912 open "/website/images/games.html" flags READ mode 0666
+Jul  2 11:50:32 10.71.56.0 a1630912 close "/website/images/games.html" bytes read 618 written 0
+Jul  2 11:50:32 10.71.56.0 a1630912 [10.71.56.0|get|0|618|0|0|0|2f776562736974652f696d616765732f67616d65732e68746d6c|]
+Jul  2 11:50:32 10.71.56.0 a1630912 open "/website/images/history.html" flags READ mode 0666
+Jul  2 11:50:33 10.71.56.0 a1630912 close "/website/images/history.html" bytes read 1133 written 0
+Jul  2 11:50:33 10.71.56.0 a1630912 [10.71.56.0|get|1|1133|0|0|0|2f776562736974652f696d616765732f686973746f72792e68746d6c|]
+Jul  2 11:50:33 10.71.56.0 a1630912 open "/website/images/Z.jpg" flags READ mode 0666
+Jul  2 11:50:33 10.71.56.0 a1630912 close "/website/images/Z.jpg" bytes read 14227 written 0
+Jul  2 11:50:33 10.71.56.0 a1630912 [10.71.56.0|get|0|14227|0|0|0|2f776562736974652f696d616765732f5a2e6a7067|]
+Jul  2 11:50:33 10.71.56.0 a1630912 open "/website/images/dogy.gif" flags READ mode 0666
+Jul  2 11:50:33 10.71.56.0 a1630912 close "/website/images/dogy.gif" bytes read 317605 written 0
+Jul  2 11:50:33 10.71.56.0 a1630912 [10.71.56.0|get|0|317605|0|0|0|2f776562736974652f696d616765732f646f67792e676966|]
+Jul  2 11:50:34 10.71.56.0 a1630912 open "/website/images/dog.jpg" flags READ mode 0666
+Jul  2 11:50:34 10.71.56.0 a1630912 close "/website/images/dog.jpg" bytes read 22121 written 0
+Jul  2 11:50:34 10.71.56.0 a1630912 [10.71.56.0|get|0|22121|0|0|0|2f776562736974652f696d616765732f646f672e6a7067|]
+Jul  2 11:50:34 10.71.56.0 a1630912 open "/website/images/background.jpg" flags READ mode 0666
+Jul  2 11:50:35 10.71.56.0 a1630912 close "/website/images/background.jpg" bytes read 67682 written 0
+Jul  2 11:50:35 10.71.56.0 a1630912 [10.71.56.0|get|1|67682|0|0|0|2f776562736974652f696d616765732f6261636b67726f756e642e6a7067|]
+Jul  2 11:50:35 10.71.56.0 a1630912 open "/website/images/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" flags READ mode 0666
+Jul  2 11:50:54 10.71.56.0 a1630912 close "/website/images/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" bytes read 6112690 written 0
+Jul  2 11:50:54 10.71.56.0 a1630912 [10.71.56.0|get|19|6112690|0|0|0|2f776562736974652f696d616765732f617564696f2f506f6e67207468652041746d6f737068657265202d2044616e205f4c65626f5f204c65626f7769747a2c20546f6e65205365656b65722e6d7033|]
+Jul  2 11:50:55 10.71.56.0 a1630912 open "/website/images/audio/destination - Lish Grooves.mp3" flags READ mode 0666
+Jul  2 11:51:04 10.71.56.0 a1630912 close "/website/games/snake-game/SnakeGame-1.0.exe" bytes read 52014592 written 0
+Jul  2 11:51:04 10.71.56.0 a1630912 [10.71.56.0|get|36|52014592|0|0|0|2f776562736974652f67616d65732f736e616b652d67616d652f536e616b6547616d652d312e302e657865|]
+Jul  2 11:51:04 10.71.56.0 a1630912 open "/website/images/audio/blueprint for the future - Lish Grooves.mp3" flags READ mode 0666
+Jul  2 11:51:12 10.71.56.0 a1630912 close "/website/images/audio/blueprint for the future - Lish Grooves.mp3" bytes read 9926567 written 0
+Jul  2 11:51:12 10.71.56.0 a1630912 [10.71.56.0|get|8|9926567|0|0|0|2f776562736974652f696d616765732f617564696f2f626c75657072696e7420666f722074686520667574757265202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:51:13 10.71.56.0 a1630912 open "/website/images/games/snake-game/SnakeGame-1.0.exe" flags READ mode 0666
+Jul  2 11:51:13 10.71.56.0 a1630912 close "/website/images/audio/destination - Lish Grooves.mp3" bytes read 8389522 written 0
+Jul  2 11:51:13 10.71.56.0 a1630912 [10.71.56.0|get|18|8389522|0|0|0|2f776562736974652f696d616765732f617564696f2f64657374696e6174696f6e202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:51:13 10.71.56.0 a1630912 open "/website/images/images/Z.jpg" flags READ mode 0666
+Jul  2 11:51:14 10.71.56.0 a1630912 close "/website/images/images/Z.jpg" bytes read 14227 written 0
+Jul  2 11:51:14 10.71.56.0 a1630912 [10.71.56.0|get|1|14227|0|0|0|2f776562736974652f696d616765732f696d616765732f5a2e6a7067|]
+Jul  2 11:51:14 10.71.56.0 a1630912 open "/website/images/images/dogy.gif" flags READ mode 0666
+Jul  2 11:51:14 10.71.56.0 a1630912 close "/website/images/images/dogy.gif" bytes read 317605 written 0
+Jul  2 11:51:14 10.71.56.0 a1630912 [10.71.56.0|get|0|317605|0|0|0|2f776562736974652f696d616765732f696d616765732f646f67792e676966|]
+Jul  2 11:51:15 10.71.56.0 a1630912 open "/website/images/images/dog.jpg" flags READ mode 0666
+Jul  2 11:51:15 10.71.56.0 a1630912 close "/website/images/images/dog.jpg" bytes read 22121 written 0
+Jul  2 11:51:15 10.71.56.0 a1630912 [10.71.56.0|get|0|22121|0|0|0|2f776562736974652f696d616765732f696d616765732f646f672e6a7067|]
+Jul  2 11:51:15 10.71.56.0 a1630912 open "/website/images/images/background.jpg" flags READ mode 0666
+Jul  2 11:51:16 10.71.56.0 a1630912 close "/website/images/images/background.jpg" bytes read 67682 written 0
+Jul  2 11:51:16 10.71.56.0 a1630912 [10.71.56.0|get|1|67682|0|0|0|2f776562736974652f696d616765732f696d616765732f6261636b67726f756e642e6a7067|]
+Jul  2 11:51:16 10.71.56.0 a1630912 open "/website/website/news.html" flags READ mode 0666
+Jul  2 11:51:16 10.71.56.0 a1630912 close "/website/website/news.html" bytes read 814 written 0
+Jul  2 11:51:16 10.71.56.0 a1630912 [10.71.56.0|get|0|814|0|0|0|2f776562736974652f776562736974652f6e6577732e68746d6c|]
+Jul  2 11:51:16 10.71.56.0 a1630912 open "/website/website/style.css" flags READ mode 0666
+Jul  2 11:51:16 10.71.56.0 a1630912 close "/website/website/style.css" bytes read 373 written 0
+Jul  2 11:51:16 10.71.56.0 a1630912 [10.71.56.0|get|0|373|0|0|0|2f776562736974652f776562736974652f7374796c652e637373|]
+Jul  2 11:51:16 10.71.56.0 a1630912 open "/website/website/music.html" flags READ mode 0666
+Jul  2 11:51:17 10.71.56.0 a1630912 close "/website/website/music.html" bytes read 545 written 0
+Jul  2 11:51:17 10.71.56.0 a1630912 [10.71.56.0|get|1|545|0|0|0|2f776562736974652f776562736974652f6d757369632e68746d6c|]
+Jul  2 11:51:17 10.71.56.0 a1630912 open "/website/website/index.html" flags READ mode 0666
+Jul  2 11:51:17 10.71.56.0 a1630912 close "/website/website/index.html" bytes read 785 written 0
+Jul  2 11:51:17 10.71.56.0 a1630912 [10.71.56.0|get|0|785|0|0|0|2f776562736974652f776562736974652f696e6465782e68746d6c|]
+Jul  2 11:51:17 10.71.56.0 a1630912 open "/website/website/games.html" flags READ mode 0666
+Jul  2 11:51:17 10.71.56.0 a1630912 close "/website/website/games.html" bytes read 195 written 0
+Jul  2 11:51:17 10.71.56.0 a1630912 [10.71.56.0|get|0|195|0|0|0|2f776562736974652f776562736974652f67616d65732e68746d6c|]
+Jul  2 11:51:17 10.71.56.0 a1630912 open "/website/website/history.html" flags READ mode 0666
+Jul  2 11:51:18 10.71.56.0 a1630912 close "/website/website/history.html" bytes read 560 written 0
+Jul  2 11:51:18 10.71.56.0 a1630912 [10.71.56.0|get|1|560|0|0|0|2f776562736974652f776562736974652f686973746f72792e68746d6c|]
+Jul  2 11:51:18 10.71.56.0 a1630912 open "/website/website/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" flags READ mode 0666
+Jul  2 11:51:30 10.71.56.0 a1630912 close "/website/website/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" bytes read 6112690 written 0
+Jul  2 11:51:30 10.71.56.0 a1630912 [10.71.56.0|get|12|6112690|0|0|0|2f776562736974652f776562736974652f617564696f2f506f6e67207468652041746d6f737068657265202d2044616e205f4c65626f5f204c65626f7769747a2c20546f6e65205365656b65722e6d7033|]
+Jul  2 11:51:30 10.71.56.0 a1630912 open "/website/website/audio/destination - Lish Grooves.mp3" flags READ mode 0666
+Jul  2 11:51:45 10.71.56.0 a1630912 close "/website/website/audio/destination - Lish Grooves.mp3" bytes read 8389522 written 0
+Jul  2 11:51:45 10.71.56.0 a1630912 [10.71.56.0|get|15|8389522|0|0|0|2f776562736974652f776562736974652f617564696f2f64657374696e6174696f6e202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:51:45 10.71.56.0 a1630912 open "/website/website/audio/blueprint for the future - Lish Grooves.mp3" flags READ mode 0666
+Jul  2 11:51:51 10.71.56.0 a1630912 close "/website/images/games/snake-game/SnakeGame-1.0.exe" bytes read 52014592 written 0
+Jul  2 11:51:51 10.71.56.0 a1630912 [10.71.56.0|get|38|52014592|0|0|0|2f776562736974652f696d616765732f67616d65732f736e616b652d67616d652f536e616b6547616d652d312e302e657865|]
+Jul  2 11:51:51 10.71.56.0 a1630912 open "/website/website/images/Z.jpg" flags READ mode 0666
+Jul  2 11:51:51 10.71.56.0 a1630912 close "/website/website/images/Z.jpg" bytes read 14227 written 0
+Jul  2 11:51:51 10.71.56.0 a1630912 [10.71.56.0|get|0|14227|0|0|0|2f776562736974652f776562736974652f696d616765732f5a2e6a7067|]
+Jul  2 11:51:51 10.71.56.0 a1630912 open "/website/website/images/dogy.gif" flags READ mode 0666
+Jul  2 11:51:52 10.71.56.0 a1630912 close "/website/website/images/dogy.gif" bytes read 317605 written 0
+Jul  2 11:51:52 10.71.56.0 a1630912 [10.71.56.0|get|1|317605|0|0|0|2f776562736974652f776562736974652f696d616765732f646f67792e676966|]
+Jul  2 11:51:52 10.71.56.0 a1630912 open "/website/website/images/dog.jpg" flags READ mode 0666
+Jul  2 11:51:52 10.71.56.0 a1630912 close "/website/website/images/dog.jpg" bytes read 22121 written 0
+Jul  2 11:51:52 10.71.56.0 a1630912 [10.71.56.0|get|0|22121|0|0|0|2f776562736974652f776562736974652f696d616765732f646f672e6a7067|]
+Jul  2 11:51:52 10.71.56.0 a1630912 open "/website/website/images/background.jpg" flags READ mode 0666
+Jul  2 11:51:53 10.71.56.0 a1630912 close "/website/website/images/background.jpg" bytes read 67682 written 0
+Jul  2 11:51:53 10.71.56.0 a1630912 [10.71.56.0|get|1|67682|0|0|0|2f776562736974652f776562736974652f696d616765732f6261636b67726f756e642e6a7067|]
+Jul  2 11:51:53 10.71.56.0 a1630912 open "/website/website/games/snake-game/SnakeGame-1.0.exe" flags READ mode 0666
+Jul  2 11:51:58 10.71.56.0 a1630912 close "/website/website/audio/blueprint for the future - Lish Grooves.mp3" bytes read 9926567 written 0
+Jul  2 11:51:58 10.71.56.0 a1630912 [10.71.56.0|get|13|9926567|0|0|0|2f776562736974652f776562736974652f617564696f2f626c75657072696e7420666f722074686520667574757265202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:52:24 10.71.56.0 a1630912 close "/website/website/games/snake-game/SnakeGame-1.0.exe" bytes read 52014592 written 0
+Jul  2 11:52:24 10.71.56.0 a1630912 [10.71.56.0|get|31|52014592|0|0|0|2f776562736974652f776562736974652f67616d65732f736e616b652d67616d652f536e616b6547616d652d312e302e657865|]
+Jul  2 11:52:58 10.71.56.0 a1630912 session closed for local user a1630912 from [10.71.56.0]
+Jul  2 11:53:24 10.71.56.0 a1630912 session closed for local user a1630912 from [10.71.56.0]
+Jul  2 11:55:08 10.71.56.0 a1630912 Connection closed by 10.71.56.0 port 14774
+Jul  2 11:56:49 10.71.56.0 a1630912 Connection from 10.71.56.0 port 10208 on 82.165.90.146 port 22 rdomain ""
+Jul  2 11:56:49 10.71.56.0 a1630912 Accepted password for a1630912 from 10.71.56.0 port 10208 ssh2
+Jul  2 11:56:49 10.71.56.0 a1630912 Connection from 10.71.56.0 port 56124 on 82.165.90.146 port 22 rdomain ""
+Jul  2 11:56:49 10.71.56.0 a1630912 Accepted password for a1630912 from 10.71.56.0 port 56124 ssh2
+Jul  2 11:56:50 10.71.56.0 a1630912 Starting session: subsystem 'sftp' for a1630912 from 10.71.56.0 port 10208 id 0
+Jul  2 11:56:50 10.71.56.0 a1630912 Starting session: subsystem 'sftp' for a1630912 from 10.71.56.0 port 56124 id 0
+Jul  2 11:56:50 10.71.56.0 a1630912 session opened for local user a1630912 from [10.71.56.0]
+Jul  2 11:56:50 10.71.56.0 a1630912 session opened for local user a1630912 from [10.71.56.0]
+Jul  2 11:56:50 10.71.56.0 a1630912 open "/history.html" flags READ mode 0666
+Jul  2 11:56:50 10.71.56.0 a1630912 open "/games.html" flags READ mode 0666
+Jul  2 11:56:50 10.71.56.0 a1630912 close "/history.html" bytes read 654 written 0
+Jul  2 11:56:50 10.71.56.0 a1630912 [10.71.56.0|get|0|654|0|0|0|2f686973746f72792e68746d6c|]
+Jul  2 11:56:50 10.71.56.0 a1630912 close "/games.html" bytes read 196 written 0
+Jul  2 11:56:50 10.71.56.0 a1630912 [10.71.56.0|get|0|196|0|0|0|2f67616d65732e68746d6c|]
+Jul  2 11:56:50 10.71.56.0 a1630912 open "/index.html" flags READ mode 0666
+Jul  2 11:56:50 10.71.56.0 a1630912 open "/music.html" flags READ mode 0666
+Jul  2 11:56:51 10.71.56.0 a1630912 close "/index.html" bytes read 783 written 0
+Jul  2 11:56:51 10.71.56.0 a1630912 [10.71.56.0|get|1|783|0|0|0|2f696e6465782e68746d6c|]
+Jul  2 11:56:51 10.71.56.0 a1630912 close "/music.html" bytes read 549 written 0
+Jul  2 11:56:51 10.71.56.0 a1630912 [10.71.56.0|get|1|549|0|0|0|2f6d757369632e68746d6c|]
+Jul  2 11:56:51 10.71.56.0 a1630912 open "/news.html" flags READ mode 0666
+Jul  2 11:56:51 10.71.56.0 a1630912 open "/style.css" flags READ mode 0666
+Jul  2 11:56:51 10.71.56.0 a1630912 close "/news.html" bytes read 970 written 0
+Jul  2 11:56:51 10.71.56.0 a1630912 [10.71.56.0|get|0|970|0|0|0|2f6e6577732e68746d6c|]
+Jul  2 11:56:51 10.71.56.0 a1630912 close "/style.css" bytes read 373 written 0
+Jul  2 11:56:51 10.71.56.0 a1630912 [10.71.56.0|get|0|373|0|0|0|2f7374796c652e637373|]
+Jul  2 11:56:51 10.71.56.0 a1630912 open "/audio/destination - Lish Grooves.mp3" flags READ mode 0666
+Jul  2 11:56:51 10.71.56.0 a1630912 open "/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" flags READ mode 0666
+Jul  2 11:56:54 10.71.56.0 a1630912 sent status No such file
+Jul  2 11:56:56 10.71.56.0 a1630912 close "/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" bytes read 6112690 written 0
+Jul  2 11:56:56 10.71.56.0 a1630912 [10.71.56.0|get|5|6112690|0|0|0|2f617564696f2f506f6e67207468652041746d6f737068657265202d2044616e205f4c65626f5f204c65626f7769747a2c20546f6e65205365656b65722e6d7033|]
+Jul  2 11:56:56 10.71.56.0 a1630912 open "/audio/blueprint for the future - Lish Grooves.mp3" flags READ mode 0666
+Jul  2 11:56:58 10.71.56.0 a1630912 close "/audio/destination - Lish Grooves.mp3" bytes read 8389522 written 0
+Jul  2 11:56:58 10.71.56.0 a1630912 [10.71.56.0|get|7|8389522|0|0|0|2f617564696f2f64657374696e6174696f6e202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:56:58 10.71.56.0 a1630912 open "/games/style.css" flags READ mode 0666
+Jul  2 11:56:59 10.71.56.0 a1630912 close "/games/style.css" bytes read 1810 written 0
+Jul  2 11:56:59 10.71.56.0 a1630912 [10.71.56.0|get|1|1810|0|0|0|2f67616d65732f7374796c652e637373|]
+Jul  2 11:56:59 10.71.56.0 a1630912 open "/games/news.html" flags READ mode 0666
+Jul  2 11:56:59 10.71.56.0 a1630912 close "/games/news.html" bytes read 1558 written 0
+Jul  2 11:56:59 10.71.56.0 a1630912 [10.71.56.0|get|0|1558|0|0|0|2f67616d65732f6e6577732e68746d6c|]
+Jul  2 11:56:59 10.71.56.0 a1630912 open "/games/music.html" flags READ mode 0666
+Jul  2 11:56:59 10.71.56.0 a1630912 close "/games/music.html" bytes read 946 written 0
+Jul  2 11:56:59 10.71.56.0 a1630912 [10.71.56.0|get|0|946|0|0|0|2f67616d65732f6d757369632e68746d6c|]
+Jul  2 11:57:00 10.71.56.0 a1630912 open "/games/index.html" flags READ mode 0666
+Jul  2 11:57:00 10.71.56.0 a1630912 close "/games/index.html" bytes read 1694 written 0
+Jul  2 11:57:00 10.71.56.0 a1630912 [10.71.56.0|get|0|1694|0|0|0|2f67616d65732f696e6465782e68746d6c|]
+Jul  2 11:57:00 10.71.56.0 a1630912 open "/games/history.html" flags READ mode 0666
+Jul  2 11:57:00 10.71.56.0 a1630912 close "/games/history.html" bytes read 1133 written 0
+Jul  2 11:57:00 10.71.56.0 a1630912 [10.71.56.0|get|0|1133|0|0|0|2f67616d65732f686973746f72792e68746d6c|]
+Jul  2 11:57:00 10.71.56.0 a1630912 open "/games/games.html" flags READ mode 0666
+Jul  2 11:57:01 10.71.56.0 a1630912 close "/games/games.html" bytes read 618 written 0
+Jul  2 11:57:01 10.71.56.0 a1630912 [10.71.56.0|get|1|618|0|0|0|2f67616d65732f67616d65732e68746d6c|]
+Jul  2 11:57:01 10.71.56.0 a1630912 open "/games/snake-game/SnakeGame-1.0.exe" flags READ mode 0666
+Jul  2 11:57:03 10.71.56.0 a1630912 close "/audio/blueprint for the future - Lish Grooves.mp3" bytes read 9926567 written 0
+Jul  2 11:57:03 10.71.56.0 a1630912 [10.71.56.0|get|7|9926567|0|0|0|2f617564696f2f626c75657072696e7420666f722074686520667574757265202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:57:04 10.71.56.0 a1630912 open "/games/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" flags READ mode 0666
+Jul  2 11:57:07 10.71.56.0 a1630912 close "/games/audio/Pong the Atmosphere - Dan _Lebo_ Lebowitz, Tone Seeker.mp3" bytes read 6112690 written 0
+Jul  2 11:57:07 10.71.56.0 a1630912 [10.71.56.0|get|3|6112690|0|0|0|2f67616d65732f617564696f2f506f6e67207468652041746d6f737068657265202d2044616e205f4c65626f5f204c65626f7769747a2c20546f6e65205365656b65722e6d7033|]
+Jul  2 11:57:07 10.71.56.0 a1630912 open "/games/audio/blueprint for the future - Lish Grooves.mp3" flags READ mode 0666
+Jul  2 11:57:14 10.71.56.0 a1630912 close "/games/audio/blueprint for the future - Lish Grooves.mp3" bytes read 9926567 written 0
+Jul  2 11:57:14 10.71.56.0 a1630912 [10.71.56.0|get|7|9926567|0|0|0|2f67616d65732f617564696f2f626c75657072696e7420666f722074686520667574757265202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:57:14 10.71.56.0 a1630912 open "/games/audio/destination - Lish Grooves.mp3" flags READ mode 0666
+Jul  2 11:57:18 10.71.56.0 a1630912 close "/games/audio/destination - Lish Grooves.mp3" bytes read 8389522 written 0
+Jul  2 11:57:18 10.71.56.0 a1630912 [10.71.56.0|get|4|8389522|0|0|0|2f67616d65732f617564696f2f64657374696e6174696f6e202d204c6973682047726f6f7665732e6d7033|]
+Jul  2 11:57:18 10.71.56.0 a1630912 open "/games/games/snake-game/SnakeGame-1.0.exe" flags READ mode 0666
+Jul  2 11:57:59 10.71.56.0 a1630912 close "/games/games/snake-game/SnakeGame-1.0.exe" bytes read 52014592 written 0
+Jul  2 11:57:59 10.71.56.0 a1630912 [10.71.56.0|get|41|52014592|0|0|0|2f67616d65732f67616d65732f736e616b652d67616d652f536e616b6547616d652d312e302e657865|]
+Jul  2 11:57:59 10.71.56.0 a1630912 open "/games/images/Z.jpg" flags READ mode 0666
+Jul  2 11:57:59 10.71.56.0 a1630912 close "/games/images/Z.jpg" bytes read 14227 written 0
+Jul  2 11:57:59 10.71.56.0 a1630912 [10.71.56.0|get|0|14227|0|0|0|2f67616d65732f696d616765732f5a2e6a7067|]
+Jul  2 11:57:59 10.71.56.0 a1630912 open "/games/images/dogy.gif" flags READ mode 0666
+Jul  2 11:57:59 10.71.56.0 a1630912 close "/games/images/dogy.gif" bytes read 317605 written 0
+Jul  2 11:57:59 10.71.56.0 a1630912 [10.71.56.0|get|0|317605|0|0|0|2f67616d65732f696d616765732f646f67792e676966|]
+Jul  2 11:58:00 10.71.56.0 a1630912 open "/games/images/dog.jpg" flags READ mode 0666
+Jul  2 11:58:00 10.71.56.0 a1630912 close "/games/images/dog.jpg" bytes read 22121 written 0
+Jul  2 11:58:00 10.71.56.0 a1630912 [10.71.56.0|get|0|22121|0|0|0|2f67616d65732f696d616765732f646f672e6a7067|]
+Jul  2 11:58:00 10.71.56.0 a1630912 open "/games/images/background.jpg" flags READ mode 0666
+Jul  2 11:58:00 10.71.56.0 a1630912 close "/games/images/background.jpg" bytes read 67682 written 0
+Jul  2 11:58:00 10.71.56.0 a1630912 [10.71.56.0|get|0|67682|0|0|0|2f67616d65732f696d616765732f6261636b67726f756e642e6a7067|]
+Jul  2 11:58:00 10.71.56.0 a1630912 open "/images/Z.jpg" flags READ mode 0666
+Jul  2 11:58:00 10.71.56.0 a1630912 close "/images/Z.jpg" bytes read 14227 written 0
+Jul  2 11:58:00 10.71.56.0 a1630912 [10.71.56.0|get|0|14227|0|0|0|2f696d616765732f5a2e6a7067|]
+Jul  2 11:58:00 10.71.56.0 a1630912 open "/images/dogy.gif" flags READ mode 0666
+Jul  2 11:58:01 10.71.56.0 a1630912 close "/images/dogy.gif" bytes read 317605 written 0
+Jul  2 11:58:01 10.71.56.0 a1630912 [10.71.56.0|get|1|317605|0|0|0|2f696d616765732f646f67792e676966|]
+Jul  2 11:58:01 10.71.56.0 a1630912 open "/images/dog.jpg" flags READ mode 0666
+Jul  2 11:58:01 10.71.56.0 a1630912 close "/images/dog.jpg" bytes read 22121 written 0
+Jul  2 11:58:01 10.71.56.0 a1630912 [10.71.56.0|get|0|22121|0|0|0|2f696d616765732f646f672e6a7067|]
+Jul  2 11:58:01 10.71.56.0 a1630912 open "/images/background.jpg" flags READ mode 0666
+Jul  2 11:58:02 10.71.56.0 a1630912 close "/images/background.jpg" bytes read 67682 written 0
+Jul  2 11:58:02 10.71.56.0 a1630912 [10.71.56.0|get|1|67682|0|0|0|2f696d616765732f6261636b67726f756e642e6a7067|]
+Jul  2 11:58:02 10.71.56.0 a1630912 open "/logs/sftp.log" flags READ mode 0666

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to my learning page</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="main-layout">
+        <header>
+            <h1>Welcome to my learning page</h1>
+        </header>
+        <div id="clock"></div>
+        <main class="buttons-background">
+            <div class="box1">
+                <a href="/games.html"><button class="main-btn" style="background-color: green;">GAMES</button></a>
+                <a href="/music.html"><button class="main-btn" style="background-color:rgb(180, 72, 72)">MUSIC</button></a>
+                <a href="/news.html"><button class="main-btn" style="background-color:rgb(69, 69, 160)">NEWS</button></a>
+                <a href="/history.html"><button class="main-btn" style="background-color:yellowgreen">HISTORY</button></a>
+            </div>
+        </main>
+        <footer>
+            <hr>
+            author: lord_zero <br>
+            &copy;copyright reserved <br>
+            <a href="mailto:badeaadriancorneliu@gmail.com">badeaadriancorneliu@gmail.com</a>
+        </footer>
+    </div>
+    <script>
+        // Update the clock every second
+        function updateTime() {
+            const now = new Date();
+            let hours = String(now.getHours()).padStart(2, '0');
+            let minutes = String(now.getMinutes()).padStart(2, '0');
+            let seconds = String(now.getSeconds()).padStart(2, '0');
+            document.getElementById('clock').textContent = `${hours}:${minutes}:${seconds}`;
+        }
+        setInterval(updateTime, 1000);
+        updateTime();
+    </script>
+</body>
+</html>
